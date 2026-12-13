@@ -2,14 +2,13 @@ cask "relaydesk-hub" do
   version "2.0"
   sha256 "9d525859aed6c24c57cbd5a511441a5070e2349f09f1f19bbd403e56c6130727"
 
-  url "https://github.com/AmirNaderi1997/proxyHUB/releases/download/v#{version}.0/Relaydesk-#{version}-macOS-arm64.zip",
-      verified: "github.com/AmirNaderi1997/proxyHUB/"
+  url "https://github.com/AmirNaderi1997/proxyHUB/releases/download/v#{version}.0/Relaydesk-#{version}-macOS-arm64.zip"
   name "Relaydesk Hub"
   desc "Bilingual desktop workspace for managing private tunnel deployments"
   homepage "https://proxy.nsip.cam/"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Relaydesk Hub.app"
 
